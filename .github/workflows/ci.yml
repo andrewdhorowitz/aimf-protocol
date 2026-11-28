@@ -23,6 +23,6 @@ permissions:
 
 jobs:
   fleet-ci:
-    uses: andrewdhorowitz/fleet-ci/.github/workflows/fleet-ci.yml@main
+    uses: andrewhorowitz-dev/fleet-ci/.github/workflows/fleet-ci.yml@main
     with:
       py_files: "app.py main.py"
