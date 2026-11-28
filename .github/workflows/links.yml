@@ -22,4 +22,4 @@ permissions:
 
 jobs:
   fleet-links:
-    uses: andrewdhorowitz/fleet-ci/.github/workflows/fleet-links.yml@main
+    uses: andrewhorowitz-dev/fleet-ci/.github/workflows/fleet-links.yml@main
