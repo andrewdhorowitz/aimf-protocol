@@ -1,5 +1,9 @@
 {
+  "availability": "public",
   "first_released": "2026-10-26",
+  "forms": [
+    "web_app"
+  ],
   "last_released": "2026-10-30",
   "private_hosts": [],
   "project": "AIMF",
@@ -9,12 +13,12 @@
     "interactive": "https://aimf.andrewdhorowitz.com/docs/interactive-architecture.html",
     "site": "https://aimf.andrewdhorowitz.com/"
   },
+  "release_state": "testing",
   "section": {
     "blurb": "AIMF \u2014 an open protocol for structured inbound messages to AI agents.",
     "family_visible": false,
     "group": "projects",
     "include": true
   },
-  "status": "public",
-  "release_state": "testing"
+  "status": "public"
 }
